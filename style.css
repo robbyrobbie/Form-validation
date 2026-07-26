@@ -1,0 +1,15 @@
+body {
+  text-align: center;
+  margin: 10% auto;
+}
+h1 {
+  font-size: 18px;
+}
+label {
+  font-size: 11px;
+}
+div {
+  border: 1px black solid;
+  margin: auto 10%;
+  padding: 5%;
+}
